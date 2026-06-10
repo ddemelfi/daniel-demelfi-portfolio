@@ -1,0 +1,380 @@
+.writing-page .writing-header p {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.writing-page {
+  min-height: 75vh;
+}
+
+.writing-inner {
+  width: min(1050px, 100%);
+}
+
+/* Main page header */
+.writing-header {
+  width: 100%;
+  max-width: none;
+  margin: 0 0 6rem;
+  text-align: center;
+}
+
+.writing-header h1 {
+  width: 100%;
+  margin: 0 0 1.75rem;
+  text-align: center;
+}
+
+.writing-header p {
+  width: min(800px, 100%);
+  max-width: none;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Main content sections */
+.writing-section {
+  margin-top: 6rem;
+}
+
+.writing-section:first-of-type {
+  margin-top: 0;
+}
+
+/* Major section headers */
+.writing-section-heading {
+  margin-bottom: 3rem;
+}
+
+.writing-section-title-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+
+  margin-bottom: 1rem;
+}
+
+.writing-section-title-row h2 {
+  flex: 0 0 auto;
+
+  margin: 0;
+
+  color: #7df9ff;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.writing-section-line {
+  flex: 1;
+  height: 1px;
+
+  background: linear-gradient(
+    to right,
+    rgba(125, 249, 255, 0.48),
+    rgba(255, 255, 255, 0.06)
+  );
+}
+
+.writing-section-heading p {
+  max-width: 760px;
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.56);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Lists */
+.research-list,
+.research-documents-list {
+  width: 100%;
+}
+
+/* Individual research entries */
+.research-entry,
+.research-document-entry {
+  padding: 3.5rem 0 4rem;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* Date, period, and project type */
+.research-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+
+  margin-bottom: 1rem;
+
+  color: rgba(125, 249, 255, 0.68);
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Research and document titles */
+.research-entry h3,
+.research-document-entry h3 {
+  max-width: 900px;
+  margin: 0 0 1.75rem;
+
+  color: rgba(255, 255, 255, 0.94);
+  font-size: clamp(1.55rem, 2.6vw, 2.15rem);
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+/* Status and link-status information */
+.research-status-list {
+  width: min(760px, 100%);
+  margin: 0 0 2rem;
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 2rem;
+}
+
+.research-status-list > div {
+  padding: 1rem 1.1rem;
+
+  border-left: 2px solid rgba(125, 249, 255, 0.5);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.research-status-list dt {
+  margin-bottom: 0.4rem;
+
+  color: rgba(125, 249, 255, 0.72);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.research-status-list dd {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Visible project summary */
+.research-summary {
+  max-width: 900px;
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.74);
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+/* Expandable description */
+.research-details {
+  max-width: 900px;
+  margin-top: 2rem;
+}
+
+.research-details summary {
+  width: fit-content;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+
+  padding: 0.75rem 1rem;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.06);
+  color: white;
+
+  cursor: pointer;
+  list-style: none;
+
+  font-size: 0.98rem;
+  font-weight: 650;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.research-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.research-details summary::after {
+  content: "+";
+
+  color: #7df9ff;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.research-details[open] summary::after {
+  content: "−";
+}
+
+.research-details summary:hover {
+  transform: translateY(-2px);
+
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(125, 249, 255, 0.52);
+}
+
+.details-open-text {
+  display: none;
+}
+
+.research-details[open] .details-closed-text {
+  display: none;
+}
+
+.research-details[open] .details-open-text {
+  display: inline;
+}
+
+/* Full expanded description */
+.research-details-content {
+  margin-top: 2rem;
+  padding-left: 1.5rem;
+
+  border-left: 1px solid rgba(125, 249, 255, 0.3);
+}
+
+.research-details-content p {
+  max-width: 850px;
+  margin: 0 0 1.3rem;
+
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 1.04rem;
+  line-height: 1.85;
+}
+
+.research-details-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Research links */
+.research-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+  margin-top: 2rem;
+}
+
+/* Research documents */
+.research-documents-section {
+  padding-bottom: 1rem;
+}
+
+.research-document-entry > p {
+  max-width: 850px;
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.document-link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+  margin-top: 2rem;
+}
+
+/* Empty documents placeholder */
+.writing-placeholder {
+  margin: 0;
+  padding: 2.5rem 0;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 1.08rem;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* Tablet and mobile */
+@media (max-width: 700px) {
+  .writing-header {
+    margin-bottom: 4rem;
+  }
+
+  .writing-section {
+    margin-top: 4.5rem;
+  }
+
+  .writing-section-heading {
+    margin-bottom: 2.25rem;
+  }
+
+  .writing-section-title-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .writing-section-title-row h2 {
+    font-size: clamp(2.25rem, 10vw, 3.25rem);
+  }
+
+  .writing-section-line {
+    width: 100%;
+    flex: none;
+  }
+
+  .research-entry,
+  .research-document-entry {
+    padding: 2.75rem 0 3.25rem;
+  }
+
+  .research-meta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .research-meta span[aria-hidden="true"] {
+    display: none;
+  }
+
+  .research-entry h3,
+  .research-document-entry h3 {
+    margin-bottom: 1.4rem;
+  }
+
+  .research-status-list {
+    grid-template-columns: 1fr;
+  }
+
+  .research-summary,
+  .research-details-content p,
+  .research-document-entry > p {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .research-details-content {
+    padding-left: 1rem;
+  }
+
+  .document-link-row,
+  .research-links {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

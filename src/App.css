@@ -1,0 +1,62 @@
+/* The main homepage wrapper */
+.home-page {
+  width: 100%;
+  min-height: 100vh;
+  color: white;
+  background: transparent;
+  overflow-x: clip;
+}
+
+/* Remove browser spacing around sections */
+.home-page section {
+  margin: 0;
+}
+
+.hero-section {
+  width: 100%;
+  min-height: 140px;
+  padding: 28px 24px 12px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  box-sizing: border-box;
+  text-align: center;
+  background: transparent;
+}
+
+.hero-section h1 {
+  margin: 0;
+  font-size: clamp(2.75rem, 6vw, 5.5rem);
+  line-height: 1;
+}
+
+.hero-section p {
+  max-width: 800px;
+
+  /* Adds space below your name */
+  margin: 28px 0 0;
+
+  font-size: clamp(1rem, 2vw, 1.35rem);
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.app {
+  width: 100%;
+  min-height: 100svh;
+
+  display: flex;
+  flex-direction: column;
+
+  background: transparent;
+}
+
+.app-content {
+  width: 100%;
+  flex: 1;
+}

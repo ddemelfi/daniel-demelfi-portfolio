@@ -1,0 +1,134 @@
+.projects-page {
+  min-height: 70vh;
+}
+
+.projects-inner {
+  width: min(1050px, 100%);
+}
+
+/* Centered page title */
+.projects-header {
+  margin-bottom: 5rem;
+  text-align: center;
+}
+
+.projects-header h1 {
+  margin: 0;
+  font-size: clamp(2.75rem, 6vw, 5rem);
+  line-height: 1;
+}
+
+/* Project list */
+.projects-list {
+  width: 100%;
+}
+
+/*
+  Each project gets a subtle line above it.
+  This includes the first project.
+*/
+.project-entry {
+  padding: 3.5rem 0 4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+/* Project 1, Project 2, etc. */
+.project-number {
+  margin: 0 0 1rem;
+
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Project title */
+.project-entry h2 {
+  margin: 0 0 1.75rem;
+
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  line-height: 1.2;
+}
+
+/* GitHub button and visible URL */
+.project-link-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+
+  margin-bottom: 2.25rem;
+}
+
+.project-github-button {
+  min-width: 120px;
+  box-sizing: border-box;
+}
+
+.project-github-url {
+  width: fit-content;
+
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.05rem;
+  line-height: 1.5;
+  text-decoration: none;
+
+  overflow-wrap: anywhere;
+}
+
+.project-github-url:hover {
+  color: #7df9ff;
+  text-decoration: underline;
+}
+
+/* Description heading */
+.project-description h3 {
+  margin: 0 0 0.85rem;
+
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+/* Description text */
+.project-description p {
+  max-width: 850px;
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+/* Final note */
+.projects-more {
+  margin: 1rem 0 0;
+  padding: 2rem 0 1rem;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 1.1rem;
+  font-style: italic;
+  text-align: center;
+}
+
+@media (max-width: 650px) {
+  .projects-header {
+    margin-bottom: 3rem;
+  }
+
+  .project-entry {
+    padding: 2.75rem 0 3.25rem;
+  }
+
+  .project-link-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .project-github-url {
+    font-size: 0.95rem;
+  }
+}

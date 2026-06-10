@@ -1,0 +1,199 @@
+.story-section {
+  position: relative;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: 5rem;
+
+  width: 100%;
+  /*min-height: 500vh;*/
+  padding-inline: 6rem;
+
+  box-sizing: border-box;
+  background: transparent;
+  color: white;
+}
+
+/* Left side containing the animated blob */
+.sticky-visual {
+  position: sticky;
+  top: 0;
+
+  height: 100vh;
+
+  display: flex;
+  align-items: flex-start;
+  padding-top: 30vh;
+  box-sizing: border-box;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+/* Main animated cell/blob */
+.cell-blob {
+  position: relative;
+
+  width: 320px;
+  height: 320px;
+
+  background:
+    radial-gradient(
+      circle at 30% 30%,
+      #7df9ff,
+      transparent 20%
+    ),
+    radial-gradient(
+      circle at 70% 40%,
+      #ff4fd8,
+      transparent 22%
+    ),
+    radial-gradient(
+      circle at 50% 75%,
+      #8aff80,
+      transparent 20%
+    ),
+    linear-gradient(
+      135deg,
+      rgba(120, 80, 255, 0.9),
+      rgba(10, 10, 40, 0.95)
+    );
+
+  box-shadow:
+    0 0 60px rgba(125, 249, 255, 0.35),
+    inset 0 0 50px rgba(255, 255, 255, 0.18);
+}
+
+/* Glow inside the blob */
+.inner-glow {
+  position: absolute;
+  inset: 22%;
+
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  filter: blur(8px);
+}
+
+/* Small particles inside the blob */
+.particle {
+  position: absolute;
+
+  width: 22px;
+  height: 22px;
+
+  border-radius: 50%;
+  background: white;
+  opacity: 0.75;
+}
+
+.p1 {
+  top: 18%;
+  left: 30%;
+}
+
+.p2 {
+  top: 62%;
+  left: 22%;
+}
+
+.p3 {
+  top: 38%;
+  right: 18%;
+}
+
+.p4 {
+  right: 30%;
+  bottom: 20%;
+}
+
+/* Right side containing the scrolling text cards */
+.story-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 40vh;
+  padding: 20vh 0 20vh;
+}
+
+/* Individual text card */
+.story-card {
+  width: min(760px, 100%);
+  min-height: 220px;
+  padding: 2.75rem 3rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 28px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  text-align: left;
+}
+
+/* Keep your current heading size */
+.story-card h2 {
+  margin: 0 0 1.1rem;
+  font-size: clamp(1.75rem, 2.4vw, 2.25rem);
+}
+
+.story-card p {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+/* Tablet layout */
+@media (max-width: 1000px) {
+  .story-section {
+    grid-template-columns: 42% 58%;
+    column-gap: 2rem;
+    padding-inline: 2rem;
+  }
+
+  .cell-blob {
+    width: 260px;
+    height: 260px;
+  }
+
+  .story-card {
+    width: 100%;
+    padding: 2.25rem;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 800px) {
+  .story-section {
+    display: block;
+    padding-inline: 1.25rem;
+  }
+
+  .sticky-visual {
+    top: 0;
+    height: 55vh;
+  }
+
+  .cell-blob {
+    width: 220px;
+    height: 220px;
+  }
+
+  .story-text {
+    gap: 40vh;
+    padding: 10vh 0 30vh;
+  }
+
+  .story-card {
+    width: 100%;
+    min-height: 200px;
+    padding: 2rem;
+  }
+}
